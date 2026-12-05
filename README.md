@@ -1,3 +1,6 @@
+1 api.open-meteo
+
+
 # jekyll
 # step1
 gem install jekyll bundler  
